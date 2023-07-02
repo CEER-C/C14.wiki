@@ -1,6 +1,6 @@
 ###Coefficient of friction
 
-`**_u=0.4_**`
+`u=0.4`
 
 
 
