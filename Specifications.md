@@ -9,6 +9,10 @@
 
 
 ###Weight of the Mop=50grams
+
+
+
+
 _**2*50=100grams    (Total 2 Mops used)=0.1kg**_
 
 
