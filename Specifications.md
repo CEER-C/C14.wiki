@@ -1,41 +1,42 @@
-Coefficient of friction between belt drive and acrylic sheet
+> > 
+# Coefficient of friction between belt drive and acrylic sheet
 u=0.4
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 Weight of the Mop
-50grams
+# 50grams
 2*50=100grams    (Total 2 Mops used)
 =0.1kg
 -------------------------------------------------------------------------------------------------------------------------------------------------------
-BELT
-Length of belt         :40cm
-Breadth of the belt    :0.2cm
-Height of the belt     :
+# BELT
+# Length of belt         :40cm
+# Breadth of the belt    :0.2cm
+# Height of the belt     :
 -------------------------------------------------------------------------------------------------------------------------------------------------------
-Mass of Bevel gears:
+# Mass of Bevel gears:
 15grams
-2*15=30grams          (total 2 bevel gears used)
-=0.03kg
+# 2*15=30grams          (total 2 bevel gears used)
+### =0.03kg
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
-****Acrylic Sheet****
+### ****Acrylic Sheet****
 Volume of Acrylic sheet:
-length*breadth*height
-45    *30     *0.5
-=787.5cm^3
+ length *breadth *height
+## 45    *30     *0.5
+## =787.5cm^3
 
-Density of acrylic sheet:
+# Density of acrylic sheet:
 1.15g/cm^3
 
 
-Mass of acrylic sheet:
-Mass=Density*Volume
+# Mass of acrylic sheet:
+# Mass=Density*Volume
      =1.15*787.5
      =905.625gm
      =0.905kg
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
-Pulley****
-Volume of pulley:   (large pulley)
+# Pulley****
+# Volume of pulley:   (large pulley)
 Volume=4/3*pi*r^3
       =4/3*pi*2^3
       =33.49cm^3
