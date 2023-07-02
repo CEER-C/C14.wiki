@@ -1,6 +1,6 @@
 ###Coefficient of friction
 
-**_u=0.4_**
+`**_u=0.4_**`
 
 
 
@@ -13,7 +13,7 @@
 
 
 
-_**2*50=100grams    (Total 2 Mops used)=0.1kg**_
+`_**2*50=100grams    (Total 2 Mops used)=0.1kg**_`
 
 
 
