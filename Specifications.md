@@ -1,19 +1,23 @@
-#Coefficient of friction
+###Coefficient of friction
 
 u=0.4
 
 
 
+
+
+
+# 
 Weight of the Mop=50grams
 2*50=100grams    (Total 2 Mops used)=0.1kg
 
 
 
 
-#### BELT
-##### Length of belt         =40cm
-##### Breadth of the belt    =0.2cm
-##### Height of the belt     =1
+#BELT
+## Length of belt         =40cm
+## Breadth of the belt    =0.2cm
+## Height of the belt     =1
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 #### Mass of Bevel gears:
 ##### 15grams
