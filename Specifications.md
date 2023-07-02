@@ -1,12 +1,12 @@
-|Coefficient of friction between belt drive and acrylic sheet: |
-|u=0.4|
+Coefficient of friction between belt drive and acrylic sheet
+u=0.4
 -------------------------------------------------------------------------------------------------------------------------------------------------------
-|Weight of the Mop:|
+Weight of the Mop
 50grams
 2*50=100grams    (Total 2 Mops used)
 =0.1kg
 -------------------------------------------------------------------------------------------------------------------------------------------------------
-BELT****
+BELT
 Length of belt         :40cm
 Breadth of the belt    :0.2cm
 Height of the belt     :
