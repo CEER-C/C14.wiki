@@ -36,12 +36,51 @@ ___# BELT___
 
 
 
- Breadth of the belt   =0.2cm
+ Breadth of the belt   =0.5cm
 
 
 
 
- Height of the belt    =1
+ Height of the belt    =0.2
+
+
+
+_**# Volume of belt:**_
+
+
+
+
+Length * Breadth * Height
+
+
+
+40     * 0.5      * 0.2
+
+
+
+`=4cm^3`
+
+
+
+_**# Density of rubber = 1.34g/cm^3**_
+
+
+
+_# Mass = Density * Volume_
+
+
+
+= 1.34 * 4
+
+
+
+
+=5.36grams
+
+
+
+`=0.00536kg`
+
 
 
 
@@ -329,4 +368,106 @@ _**# Total Mass**_
 
 
 
-Weight of mop + Mass of belt + Mass of bevel gear + Mass of pulley + Mass of acrylic sheet + Mass of shaft + Mass of DC motor + Mass of tyre
+Weight of mop + Mass of belt + Mass of bevel gear + Mass of pulley + Mass of acrylic sheet + Mass of shaft + Mass of tyre
+
+
+
+0.1           + 0.0053       + 0.03               + 0.08            + 0.90                  + 0.01         + 0.24
+
+
+
+`=1.36kg  `  
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+_**# Force Calculation:**_
+
+
+
+Mass * Gravity  * coefficient of friction(u)
+
+
+
+1.36 * 9.8      * 0.4
+
+
+
+`=5.33kgms^-2`
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+_**# Converting Force To Newton:**_
+
+
+
+Force = 5.33 * 9.806
+
+
+
+`=52.26N`
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+_**# Torque Calculation:**_
+
+
+
+Torque = Force * Radius of pulley
+
+
+
+52.26 * 0.02
+
+
+
+`=1.04 N-m`
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+_**# Multiplying Torque with Factor of Safety(FOS):**_
+
+
+
+Torque = Force * Radius * FOS
+
+
+
+1.04 * 1.5
+
+
+
+`=1.56 N-m `
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+_**# Converting Torque to kgcm:**_
+
+
+
+Torque = 1.56/0.98
+
+
+
+`=15.91kgcm`
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+_**# Torque across DC motor:**_
+
+
+
+15.91/2         (The torque over here is divided by 2 because 2 DC motors are used)
+
+
+
+`=7.955 kg-cm`
+
+
+
+_**60 RPM DC motor is selected**_
